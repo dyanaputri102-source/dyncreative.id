@@ -29,7 +29,7 @@
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{
   font-family:var(--body);
   background:var(--paper);
@@ -394,7 +394,7 @@ footer p{color:#BFB6DE;font-size:15px;margin-top:14px;max-width:44ch}
 }
 
 /* ---------- motion ---------- */
-.rise{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rise{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
 .rise.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   .rise{opacity:1;transform:none;transition:none}
@@ -426,6 +426,8 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
 .pkg li{font-size:16px}
 .boost-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
 .boost-price .per{color:#BFB6DE}
+.addon-cta{position:relative;z-index:2;display:inline-block;margin-top:24px;background:var(--sun);color:var(--ink);padding:12px 20px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:700}
+.addon-cta:hover{background:#fff}
 .packages{padding-bottom:clamp(40px,6vw,64px)}
 .cta{transition:background .2s ease,transform .2s ease}
 .cta:active{transform:translateY(1px)}
@@ -643,7 +645,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
               <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
               <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–2 On-location Visits per Month</li>
             </ul>
-            <a class="cta" href="#contact">Let's plan your content</a>
+            <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I%27m%20interested%20in%20the%20IDR%204%2C500%2C000%20monthly%20content%20package." target="_blank" rel="noopener">Chat on WhatsApp</a>
           </div>
         </div>
       </article>
@@ -671,6 +673,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
           <li>Free domain for the first year</li>
         </ul>
         <div class="boost-note">Domain renewal after year one and the website scope are discussed before the project starts.</div>
+        <a class="addon-cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I%27m%20interested%20in%20a%20portfolio%20website." target="_blank" rel="noopener">Discuss your website on WhatsApp</a>
       </div>
       <div class="boost-card rise">
         <div class="eyebrow">Add-on 02 · One-time setup</div>
@@ -684,6 +687,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
           <li>Other business workflows, tailored to your needs</li>
         </ul>
         <div class="boost-note">Final scope, integrations and any third-party subscription costs are agreed before setup.</div>
+        <a class="addon-cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I%27m%20interested%20in%20AI%20business%20automation." target="_blank" rel="noopener">Discuss automation on WhatsApp</a>
       </div>
       <div class="boost-card alt rise">
         <div class="eyebrow">Add-on 03 · Monthly</div>
@@ -701,6 +705,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
         <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ready-to-Post Files</li>
         </ul>
         <div class="boost-note">Slide count is agreed per carousel before design starts.</div>
+        <a class="addon-cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I%27m%20interested%20in%20carousel%20posts." target="_blank" rel="noopener">Discuss carousels on WhatsApp</a>
       </div>
     </div>
   </div>
