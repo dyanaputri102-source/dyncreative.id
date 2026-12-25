@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DYN Creative, Service Catalog</title>
+<title>DYN Creative, Monthly Content Package</title>
+<meta name="description" content="10 reels per month: 5 premium, 5 simple, captions, 2 minor revisions, 1 dedicated talent and 1–2 location visits. IDR 4,500,000/month.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -412,6 +413,23 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
   }
   .rise{opacity:1;transform:none}
 }
+/* Single monthly package */
+.pkg-grid{grid-template-columns:minmax(0,1fr);max-width:none}
+.pkg{padding:clamp(24px,4vw,44px)}
+.package-body{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);margin-top:16px}
+.pkg-name{font-size:clamp(28px,4vw,40px)}
+.price{font-size:clamp(32px,4.6vw,52px);font-variant-numeric:tabular-nums}
+.price .per{display:block;margin-top:8px}
+.pkg.featured .pkg-for{margin-bottom:16px}
+.talent-note{font-size:14px;color:#BFB6DE;max-width:40ch}
+.package-inclusions{display:flex;flex-direction:column;padding-top:20px}
+.pkg li{font-size:16px}
+.boost-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+.boost-price .per{color:#BFB6DE}
+.packages{padding-bottom:clamp(40px,6vw,64px)}
+.cta{transition:background .2s ease,transform .2s ease}
+.cta:active{transform:translateY(1px)}
+@media(max-width:760px){.package-body{grid-template-columns:1fr;gap:10px}.pkg-grid{max-width:520px}.package-inclusions{padding-top:12px}.boost-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -439,7 +457,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
     <div>
       <div class="eyebrow">Service Catalog · Short-form video production</div>
       <h1>Your brand,<br>in the first<br><em>three seconds.</em></h1>
-      <p>DYN Creative builds short-form video systems for businesses that need to show up every week, not once a quarter. Every package mixes two formats, one built to capture attention, one built to convert it.</p>
+      <p>DYN Creative builds short-form video systems for businesses that need to show up every week, not once a quarter. Our monthly package mixes two formats, one built to capture attention, one built to convert it.</p>
       <div class="hero-meta">
         <div class="chip">9:16 NATIVE</div>
         <div class="chip">HD DELIVERY</div>
@@ -449,7 +467,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
     <div class="reel">
       <div class="frame"><div class="glow g-warm"></div><div class="rec"></div><div class="label">SIMPLE</div></div>
       <div class="frame"><div class="glow g-dusk"></div><div class="rec"></div><div class="label">PREMIUM</div></div>
-      <div class="frame"><div class="glow g-cool"></div><div class="rec"></div><div class="label">ADS CUT</div></div>
+      <div class="frame"><div class="glow g-cool"></div><div class="rec"></div><div class="label">YOUR TALENT</div></div>
     </div>
   </div>
 </section>
@@ -460,7 +478,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
     <div class="rise">
       <div class="eyebrow">The two formats</div>
       <h2 class="section-title">Attention, then conversion.</h2>
-      <p class="lede">One format earns the attention. The other turns it into an inquiry. Every package is priced around a deliberate mix of both, so you are never choosing between reach and results.</p>
+      <p class="lede">One format earns the attention. The other turns it into an inquiry. Your monthly package includes a deliberate mix of both, so you are never choosing between reach and results.</p>
     </div>
 
     <div class="fmt-grid">
@@ -489,7 +507,6 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
           <li>Voice Over</li>
           <li>Service Explanation</li>
           <li>Customer Testimonial</li>
-          <li>Meta Ads Campaign Video</li>
         </ul>
       </div>
     </div>
@@ -503,7 +520,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
       <div>
         <div class="eyebrow">Selected work</div>
         <h2 class="section-title">Reference reel.</h2>
-        <p class="lede">Grouped by format, so you can see the difference in production weight before you choose a package. Each card opens the video in a new tab.</p>
+        <p class="lede">Grouped by format, so you can see the difference in production weight before we plan your content. Each card opens the video in a new tab.</p>
       </div>
       <div class="tc">9:16 · OPENS EXTERNALLY</div>
     </div>
@@ -603,89 +620,33 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
 <section class="packages" id="packages">
   <div class="wrap">
     <div class="rise">
-      <div class="eyebrow">Monthly packages</div>
-      <h2 class="section-title">Pick the output you need this quarter.</h2>
-      <div class="pkg-head">
-        <p class="lede">All packages run month to month. Video counts are per month and include both formats.</p>
-        <div class="cur-switch" role="group" aria-label="Currency">
-          <button type="button" class="cur-btn on" data-set="idr" aria-pressed="true">IDR</button>
-          <button type="button" class="cur-btn" data-set="usd" aria-pressed="false">USD</button>
-        </div>
-      </div>
-      <p class="promo-note">August promo, valid until <span class="fill">31 August 2026</span>. Struck prices are the standard rate from September.</p>
-      <p class="rate-note" id="rateNote" hidden>USD prices are fixed for this catalog and settled by international transfer. Bank and transfer fees are covered by the client.</p>
+      <div class="eyebrow">Monthly content package</div>
+      <h2 class="section-title">10 reels. One familiar face.</h2>
+      <p class="lede">A consistent mix of premium and simple reels, with one dedicated talent for your brand.</p>
     </div>
-
     <div class="pkg-grid">
-
-      <!-- ORGANIC -->
-      <article class="pkg rise">
-        <div class="grade"><i style="background:#FFD98C"></i><i style="background:#FFB43C"></i><i style="background:#FF8A5B"></i><i style="background:#FF5A3C"></i><i style="background:#7A2C6B"></i><i style="background:#2A2150"></i></div>
-        <div class="pkg-name">Organic</div>
-        <div class="price"><span class="cur" data-cur>IDR</span><s class="was"><span class="amt" data-idr="3,500,000" data-usd="219">3,500,000</span></s> <span class="amt" data-idr="3,000,000" data-usd="189">3,000,000</span> <span class="per">/ month</span></div><div class="promo-tag">August promo</div>
-        <p class="pkg-for">For businesses that want to build a strong and consistent online presence through engaging short-form videos.</p>
-        <ul>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>6 Simple Short Form Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>4 Premium Short Form Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full Editing Included</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1-Hour Brand Discovery Call, online</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Creative Direction</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1 Revision per Video</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>HD Video Delivery</li>
-        </ul>
-        <a class="cta" href="#contact">Start with Organic</a>
-      </article>
-
-      <!-- GROWTH -->
       <article class="pkg featured rise">
-        <div class="tag">Most chosen</div>
-        <div class="grade"><i style="background:#FFB43C"></i><i style="background:#FF8A5B"></i><i style="background:#FF5A3C"></i><i style="background:#12BFA3"></i><i style="background:#0E8F86"></i><i style="background:#EDE9F6"></i></div>
-        <div class="pkg-name">Growth</div>
-        <div class="price"><span class="cur" data-cur>IDR</span><s class="was"><span class="amt" data-idr="7,000,000" data-usd="439">7,000,000</span></s> <span class="amt" data-idr="5,800,000" data-usd="369">5,800,000</span> <span class="per">/ month</span></div><div class="promo-tag">August promo</div>
-        <p class="pkg-for">For businesses looking to increase brand visibility and generate more customer inquiries.</p>
-        <ul>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>8 Simple Short Form Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>6 Premium Short Form Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full Editing Included</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1-Hour Brand Discovery Call, online</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Creative Direction</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>CTA Optimization</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Social Media Posting</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Comment &amp; DM Management</li>
-          <li class="bonus"><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M8 2l1.8 3.9L14 6.5l-3 3 .8 4.3L8 11.8 4.2 13.8 5 9.5l-3-3 4.2-.6L8 2z" fill="#FFB43C"/></svg>Bonus: Meta Ads Setup, 7-day campaign</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Performance Report</li>
-        </ul>
-        <a class="cta" href="#contact">Start with Growth</a>
+        <div class="grade" aria-hidden="true"><i style="background:#FFB43C"></i><i style="background:#FF8A5B"></i><i style="background:#FF5A3C"></i><i style="background:#12BFA3"></i><i style="background:#0E8F86"></i><i style="background:#EDE9F6"></i></div>
+        <div class="package-body">
+          <div class="package-intro">
+            <h3 class="pkg-name">Brand Content</h3>
+            <div class="price"><span class="cur">IDR</span>4,500,000 <span class="per">/ month</span></div>
+            <p class="pkg-for">10 reels every month, with a consistent face representing your brand.</p>
+            <p class="talent-note">The same talent works exclusively for your brand and stays with your content, without rotation or replacement.</p>
+          </div>
+          <div class="package-inclusions">
+            <ul>
+              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 Premium Reels</li>
+              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 Simple Reels</li>
+              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
+              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1 Dedicated Talent</li>
+              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
+              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–2 On-location Visits per Month</li>
+            </ul>
+            <a class="cta" href="#contact">Let's plan your content</a>
+          </div>
+        </div>
       </article>
-
-      <!-- PREMIUM -->
-      <article class="pkg rise">
-        <div class="grade"><i style="background:#2A2150"></i><i style="background:#12BFA3"></i><i style="background:#7ADFCE"></i><i style="background:#FFD98C"></i><i style="background:#FF8A5B"></i><i style="background:#191330"></i></div>
-        <div class="pkg-name">Premium</div>
-        <div class="price"><span class="cur" data-cur>IDR</span><s class="was"><span class="amt" data-idr="12,000,000" data-usd="749">12,000,000</span></s> <span class="amt" data-idr="9,500,000" data-usd="599">9,500,000</span> <span class="per">/ month</span></div><div class="promo-tag">August promo</div>
-        <p class="pkg-for">A complete video marketing solution for brands that want to scale with consistent, strategic content.</p>
-        <ul>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>10 Simple Short Form Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>8 Premium Short Form Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full Editing Included</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1-Hour Brand Discovery Call, online</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Creative Strategy Session</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Scriptwriting, Premium Videos</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hook Development</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption &amp; CTA Copywriting</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
-          <li class="bonus"><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M8 2l1.8 3.9L14 6.5l-3 3 .8 4.3L8 11.8 4.2 13.8 5 9.5l-3-3 4.2-.6L8 2z" fill="#12BFA3"/></svg>Meta Ads Setup, 1 campaign for 1 month</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Performance Report</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Strategy Consultation</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority Support</li>
-        </ul>
-        <p class="pkg-note">Ad spend billed separately, as always.</p>
-        <a class="cta" href="#contact">Start with Premium</a>
-      </article>
-
     </div>
   </div>
 </section>
@@ -695,33 +656,40 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
   <div class="wrap">
     <div class="rise" style="margin-bottom:30px">
       <div class="eyebrow">Add-ons</div>
-      <h2 class="section-title">Bolt these onto any package.</h2>
-      <p class="lede">Or run them on their own. Both are month to month, same terms as everything else.</p>
+      <h2 class="section-title">Add more to your monthly content.</h2>
+      <p class="lede">Optional services outside the monthly package. Choose what your business needs, with scope and pricing agreed before work begins.</p>
     </div>
 
     <div class="boost-grid">
       <div class="boost-card rise">
-        <div class="eyebrow">Add-on 01</div>
-        <h3>Ads Booster</h3>
-        <p>For businesses that want to generate more qualified inquiries through paid advertising.</p>
-        <div class="boost-price"><small>STARTING FROM</small><span class="cur-b" data-cur>IDR</span> <span class="amt" data-idr="4,000,000" data-usd="249">4,000,000</span> <span class="per" style="color:#BFB6DE">/ month</span></div>
+        <div class="eyebrow">Add-on 01 · One-time project</div>
+        <h3>Portfolio Website</h3>
+        <p>A website to introduce your brand, showcase your portfolio and help potential clients reach you.</p>
+        <div class="boost-price"><small>STARTING FROM</small><span class="cur-b">IDR</span> 1,250,000 <span class="per">/ project</span></div>
         <ul class="boost-list">
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Campaign Strategy</li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Marketing Objective Planning</li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1 Premium Short Form Video for Ads, or by request</li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Meta Ads Setup, 1 month campaign</li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Audience Targeting</li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Campaign Monitoring &amp; Optimization</li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Ads Performance Report</li>
+          <li>Portfolio website creation</li>
+          <li>Free domain for the first year</li>
         </ul>
-        <div class="boost-note">Ad spend is billed separately, based on your campaign budget.</div>
+        <div class="boost-note">Domain renewal after year one and the website scope are discussed before the project starts.</div>
       </div>
-
+      <div class="boost-card rise">
+        <div class="eyebrow">Add-on 02 · One-time setup</div>
+        <h3>AI Business Automation</h3>
+        <p>Automation setup for the everyday tasks that keep your business running.</p>
+        <div class="boost-price"><small>STARTING FROM</small><span class="cur-b">IDR</span> 1,500,000 <span class="per">/ setup</span></div>
+        <ul class="boost-list">
+          <li>Invoice generator</li>
+          <li>Lead collection and follow-up workflows</li>
+          <li>CRM workflows</li>
+          <li>Other business workflows, tailored to your needs</li>
+        </ul>
+        <div class="boost-note">Final scope, integrations and any third-party subscription costs are agreed before setup.</div>
+      </div>
       <div class="boost-card alt rise">
-        <div class="eyebrow">Add-on 02</div>
+        <div class="eyebrow">Add-on 03 · Monthly</div>
         <h3>Carousel Post</h3>
         <p>For businesses that want to educate, explain and stay visible in the feed, without another shoot day.</p>
-        <div class="boost-price"><small>STARTING FROM</small><span class="cur-b" data-cur>IDR</span> <span class="amt" data-idr="2,500,000" data-usd="159">2,500,000</span> <span class="per" style="color:#BFB6DE">/ month</span></div>
+        <div class="boost-price"><small>STARTING FROM</small><span class="cur-b" data-cur>IDR</span> <span class="amt" data-idr="2,500,000">2,500,000</span> <span class="per" style="color:#BFB6DE">/ month</span></div>
         <ul class="boost-list">
         <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>8 Carousel Posts per month</li>
         <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>4 to 10 slides per carousel</li>
@@ -766,7 +734,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
         <div class="cnum">03</div>
         <div>
           <h4>Revisions</h4>
-          <p>One revision per video on Organic, two minor revisions on Growth and Premium. Minor means captions, text, trims, music or colour tweaks, not a new concept or a re-shoot. Send feedback in one go within <span class="fill">3 working days</span>, after that we treat the video as approved.</p>
+          <p>Two minor revisions per video are included. Minor means captions, text, trims, music or colour tweaks, not a new concept or a re-shoot. Send feedback in one go within <span class="fill">3 working days</span>, after that we treat the video as approved.</p>
         </div>
       </article>
       <article class="clause">
@@ -780,7 +748,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
         <div class="cnum">05</div>
         <div>
           <h4>Rescheduling</h4>
-          <p><span class="fill">48 hours</span> notice to move a shoot day. If talent does not show up, the session still counts for that month.</p>
+          <p><span class="fill">48 hours</span> notice to move a shoot day. Shoot dates are coordinated with your dedicated talent.</p>
         </div>
       </article>
       <article class="clause">
@@ -800,15 +768,15 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
       <article class="clause">
         <div class="cnum">08</div>
         <div>
-          <h4>Ads and results</h4>
-          <p>Ad spend is billed separately and paid to Meta from your own account. We run and optimise the campaign, Meta decides delivery, so we commit to the work rather than to a specific number of views or leads.</p>
+          <h4>Dedicated talent and visits</h4>
+          <p>One dedicated talent works exclusively for your brand, without rotation or replacement. The package includes 1–2 on-location visits per month, scheduled together before production.</p>
         </div>
       </article>
       <article class="clause">
         <div class="cnum">09</div>
         <div>
           <h4>Anything outside the package</h4>
-          <p>Extra videos, other formats, or a different scope entirely can be arranged. Bring it up in the discovery call, we agree on what is needed and fix the price before any work starts.</p>
+          <p>Extra videos, other formats, or a different scope entirely can be arranged. Bring it up when we plan your content, we agree on what is needed and fix the price before any work starts.</p>
         </div>
       </article>
     </div>
@@ -824,7 +792,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
       <div>
         <div class="eyebrow" style="color:var(--sun)">Next step</div>
         <h2>Send us the brand.<br>We will send back a plan.</h2>
-        <p>Tell us what you sell and who you sell it to. We will come back with a content angle and the package that fits it.</p>
+        <p>Tell us what you sell and who you sell it to. We will come back with a content angle and a monthly content plan.</p>
       </div>
       <div class="contacts">
         <div class="contact-row"><span>WhatsApp</span><a href="https://wa.me/62881010094857" target="_blank" rel="noopener">+62 881 0100 94857</a></div>
@@ -844,16 +812,6 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
 const io = new IntersectionObserver((entries)=>{
   entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
 },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-const btns=document.querySelectorAll('.cur-btn');
-const note=document.getElementById('rateNote');
-btns.forEach(b=>b.addEventListener('click',()=>{
-  const mode=b.dataset.set;
-  btns.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
-  document.querySelectorAll('.amt').forEach(a=>{a.textContent=a.dataset[mode]});
-  document.querySelectorAll('[data-cur]').forEach(c=>{c.textContent=mode.toUpperCase()});
-  note.hidden = mode!=='usd';
-}));
-
 document.querySelectorAll('.rise').forEach((el,i)=>{
   el.style.transitionDelay = (i%3)*70 + 'ms';
   io.observe(el);
