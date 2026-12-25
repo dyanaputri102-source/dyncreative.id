@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DYN Creative, Monthly Content Package</title>
-<meta name="description" content="10 reels per month: 5 premium, 5 simple, captions, 2 minor revisions, 1 dedicated talent and 1–2 location visits. IDR 4,500,000/month.">
+<title>DYN Creative, Service Catalog</title>
+<meta name="description" content="Explore DYN Creative Organic, Growth and Premium video packages. Organic starts at IDR 4,500,000/month with 10 reels and a dedicated talent. Portfolio websites and AI automation are available as add-ons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -413,25 +413,35 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
   }
   .rise{opacity:1;transform:none}
 }
-/* Single monthly package */
-.pkg-grid{grid-template-columns:minmax(0,1fr);max-width:none}
-.pkg{padding:clamp(24px,4vw,44px)}
-.package-body{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);margin-top:16px}
-.pkg-name{font-size:clamp(28px,4vw,40px)}
-.price{font-size:clamp(32px,4.6vw,52px);font-variant-numeric:tabular-nums}
-.price .per{display:block;margin-top:8px}
-.pkg.featured .pkg-for{margin-bottom:16px}
-.talent-note{font-size:14px;color:#BFB6DE;max-width:40ch}
-.package-inclusions{display:flex;flex-direction:column;padding-top:20px}
-.pkg li{font-size:16px}
-.boost-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+/* Add-ons and package refinements */
+.price{font-variant-numeric:tabular-nums}
+.talent-detail{display:block;font-size:12px;line-height:1.6;color:var(--ink-soft);margin-top:5px}
 .boost-price .per{color:#BFB6DE}
 .addon-cta{position:relative;z-index:2;display:inline-block;margin-top:24px;background:var(--sun);color:var(--ink);padding:12px 20px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:700}
 .addon-cta:hover{background:#fff}
-.packages{padding-bottom:clamp(40px,6vw,64px)}
 .cta{transition:background .2s ease,transform .2s ease}
 .cta:active{transform:translateY(1px)}
-@media(max-width:760px){.package-body{grid-template-columns:1fr;gap:10px}.pkg-grid{max-width:520px}.package-inclusions{padding-top:12px}.boost-grid{grid-template-columns:1fr}}
+
+/* Floating reel cards, with perspective and cursor tilt */
+.reel{perspective:1000px;transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .45s ease-out;isolation:isolate}
+.reel .frame{--rest-angle:0deg;--rest-y:0px;animation:reel-float 6s ease-in-out infinite;transform-origin:center;backface-visibility:hidden;border:1px solid rgba(255,255,255,.22);min-width:0}
+.reel .frame:nth-child(1){--rest-angle:-3deg;--rest-y:10px;animation-delay:-1.8s}
+.reel .frame:nth-child(2){animation-delay:-3.8s}
+.reel .frame:nth-child(3){--rest-angle:3deg;--rest-y:10px;animation-delay:-.7s}
+.reel .frame::after{content:"";position:absolute;inset:-30% -65%;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.15) 49%,transparent 63%);transform:translateX(-45%);animation:reel-shine 8s ease-in-out infinite;pointer-events:none}
+.reel .frame .glow{inset:-12%;animation:grade-drift 9s ease-in-out infinite alternate}
+.reel .frame:nth-child(2) .glow{animation-delay:-4s}
+.reel .frame:nth-child(3) .glow{animation-delay:-7s}
+.reel .frame .label{z-index:2;transform:translateZ(18px)}
+.reel .frame .rec{z-index:2;animation:record-pulse 2.4s ease-in-out infinite}
+@keyframes reel-float{0%,100%{transform:translate3d(0,var(--rest-y),0) rotateZ(var(--rest-angle)) rotateY(-5deg)}50%{transform:translate3d(0,calc(var(--rest-y) - 18px),24px) rotateZ(calc(var(--rest-angle) + 1.5deg)) rotateY(5deg)}}
+@keyframes reel-shine{0%,25%{transform:translateX(-45%)}75%,100%{transform:translateX(45%)}}
+@keyframes grade-drift{from{transform:scale(1.04) translateY(-3%)}to{transform:scale(1.14) translateY(4%)}}
+@keyframes record-pulse{0%,100%{opacity:1;box-shadow:0 0 0 4px rgba(255,90,60,.25)}50%{opacity:.55;box-shadow:0 0 0 7px rgba(255,90,60,.05)}}
+@keyframes rise-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.rise.in{animation:rise-enter .65s ease both;animation-delay:var(--rise-delay,0ms)}
+@media(prefers-reduced-motion:reduce){.reel,.reel .frame,.reel .frame::after,.reel .frame .glow,.reel .frame .rec,.rise.in{animation:none!important;transition:none!important}.reel{transform:none}.reel .frame{transform:rotate(var(--rest-angle)) translateY(var(--rest-y))}}
+@media print{.reel .frame,.rise.in{animation:none!important;opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -459,7 +469,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
     <div>
       <div class="eyebrow">Service Catalog · Short-form video production</div>
       <h1>Your brand,<br>in the first<br><em>three seconds.</em></h1>
-      <p>DYN Creative builds short-form video systems for businesses that need to show up every week, not once a quarter. Our monthly package mixes two formats, one built to capture attention, one built to convert it.</p>
+      <p>DYN Creative builds short-form video systems for businesses that need to show up every week, not once a quarter. Every package mixes two formats, one built to capture attention, one built to convert it.</p>
       <div class="hero-meta">
         <div class="chip">9:16 NATIVE</div>
         <div class="chip">HD DELIVERY</div>
@@ -480,7 +490,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
     <div class="rise">
       <div class="eyebrow">The two formats</div>
       <h2 class="section-title">Attention, then conversion.</h2>
-      <p class="lede">One format earns the attention. The other turns it into an inquiry. Your monthly package includes a deliberate mix of both, so you are never choosing between reach and results.</p>
+      <p class="lede">One format earns the attention. The other turns it into an inquiry. Every package includes a deliberate mix of both, so you are never choosing between reach and results.</p>
     </div>
 
     <div class="fmt-grid">
@@ -622,33 +632,82 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
 <section class="packages" id="packages">
   <div class="wrap">
     <div class="rise">
-      <div class="eyebrow">Monthly content package</div>
-      <h2 class="section-title">10 reels. One familiar face.</h2>
-      <p class="lede">A consistent mix of premium and simple reels, with one dedicated talent for your brand.</p>
+      <div class="eyebrow">Monthly packages</div>
+      <h2 class="section-title">Pick the output you need this quarter.</h2>
+      <div class="pkg-head">
+        <p class="lede">All packages run month to month. Video counts are per month and include both formats.</p>
+      </div>
     </div>
+
     <div class="pkg-grid">
-      <article class="pkg featured rise">
-        <div class="grade" aria-hidden="true"><i style="background:#FFB43C"></i><i style="background:#FF8A5B"></i><i style="background:#FF5A3C"></i><i style="background:#12BFA3"></i><i style="background:#0E8F86"></i><i style="background:#EDE9F6"></i></div>
-        <div class="package-body">
-          <div class="package-intro">
-            <h3 class="pkg-name">Brand Content</h3>
-            <div class="price"><span class="cur">IDR</span>4,500,000 <span class="per">/ month</span></div>
-            <p class="pkg-for">10 reels every month, with a consistent face representing your brand.</p>
-            <p class="talent-note">The same talent works exclusively for your brand and stays with your content, without rotation or replacement.</p>
-          </div>
-          <div class="package-inclusions">
-            <ul>
-              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 Premium Reels</li>
-              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 Simple Reels</li>
-              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
-              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1 Dedicated Talent</li>
-              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
-              <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–2 On-location Visits per Month</li>
-            </ul>
-            <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I%27m%20interested%20in%20the%20IDR%204%2C500%2C000%20monthly%20content%20package." target="_blank" rel="noopener">Chat on WhatsApp</a>
-          </div>
-        </div>
+
+      <!-- ORGANIC -->
+      <article class="pkg rise">
+        <div class="grade"><i style="background:#FFD98C"></i><i style="background:#FFB43C"></i><i style="background:#FF8A5B"></i><i style="background:#FF5A3C"></i><i style="background:#7A2C6B"></i><i style="background:#2A2150"></i></div>
+        <div class="pkg-name">Organic</div>
+        <div class="price"><span class="cur">IDR</span><s class="was"><span class="amt" data-idr="5,300,000">5,300,000</span></s> <span class="amt" data-idr="4,500,000">4,500,000</span> <span class="per">/ month</span></div>
+        <p class="pkg-for">For businesses that want to build a strong and consistent online presence through engaging short-form videos.</p>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 Simple Reels</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5 Premium Reels</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full Editing Included</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1-Hour Brand Discovery Call, online</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Creative Direction</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>HD Video Delivery</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 Dedicated Talent<small class="talent-detail">The same talent works exclusively for your brand, without rotation or replacement.</small></span></li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–2 On-location Visits per Month</li>
+        </ul>
+        <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I'm%20interested%20in%20the%20Organic%20package." target="_blank" rel="noopener">Start with Organic on WhatsApp</a>
       </article>
+
+      <!-- GROWTH -->
+      <article class="pkg featured rise">
+        <div class="tag">Most chosen</div>
+        <div class="grade"><i style="background:#FFB43C"></i><i style="background:#FF8A5B"></i><i style="background:#FF5A3C"></i><i style="background:#12BFA3"></i><i style="background:#0E8F86"></i><i style="background:#EDE9F6"></i></div>
+        <div class="pkg-name">Growth</div>
+        <div class="price"><span class="cur" data-cur>IDR</span><s class="was"><span class="amt" data-idr="7,000,000">7,000,000</span></s> <span class="amt" data-idr="6,200,000">6,200,000</span> <span class="per">/ month</span></div><div class="promo-tag">August promo</div>
+        <p class="pkg-for">For businesses looking to increase brand visibility and generate more customer inquiries.</p>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>8 Simple Short Form Videos</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>6 Premium Short Form Videos</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full Editing Included</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1-Hour Brand Discovery Call, online</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Creative Direction</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>CTA Optimization</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Social Media Posting</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Comment &amp; DM Management</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FFB43C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Performance Report</li>
+        </ul>
+        <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I'm%20interested%20in%20the%20Growth%20package." target="_blank" rel="noopener">Start with Growth on WhatsApp</a>
+      </article>
+
+      <!-- PREMIUM -->
+      <article class="pkg rise">
+        <div class="grade"><i style="background:#2A2150"></i><i style="background:#12BFA3"></i><i style="background:#7ADFCE"></i><i style="background:#FFD98C"></i><i style="background:#FF8A5B"></i><i style="background:#191330"></i></div>
+        <div class="pkg-name">Premium</div>
+        <div class="price"><span class="cur" data-cur>IDR</span><s class="was"><span class="amt" data-idr="12,000,000">12,000,000</span></s> <span class="amt" data-idr="9,500,000">9,500,000</span> <span class="per">/ month</span></div><div class="promo-tag">August promo</div>
+        <p class="pkg-for">A complete video marketing solution for brands that want to scale with consistent, strategic content.</p>
+        <ul>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>10 Simple Short Form Videos</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>8 Premium Short Form Videos</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full Editing Included</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1-Hour Brand Discovery Call, online</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Creative Strategy Session</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Scriptwriting, Premium Videos</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hook Development</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption &amp; CTA Copywriting</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Performance Report</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Strategy Consultation</li>
+          <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority Support</li>
+        </ul>
+        <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I'm%20interested%20in%20the%20Premium%20package." target="_blank" rel="noopener">Start with Premium on WhatsApp</a>
+      </article>
+
     </div>
   </div>
 </section>
@@ -739,7 +798,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
         <div class="cnum">03</div>
         <div>
           <h4>Revisions</h4>
-          <p>Two minor revisions per video are included. Minor means captions, text, trims, music or colour tweaks, not a new concept or a re-shoot. Send feedback in one go within <span class="fill">3 working days</span>, after that we treat the video as approved.</p>
+          <p>All three packages include two minor revisions per video. Minor means captions, text, trims, music or colour tweaks, not a new concept or a re-shoot. Send feedback in one go within <span class="fill">3 working days</span>, after that we treat the video as approved.</p>
         </div>
       </article>
       <article class="clause">
@@ -773,8 +832,8 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
       <article class="clause">
         <div class="cnum">08</div>
         <div>
-          <h4>Dedicated talent and visits</h4>
-          <p>One dedicated talent works exclusively for your brand, without rotation or replacement. The package includes 1–2 on-location visits per month, scheduled together before production.</p>
+          <h4>Organic talent and visits</h4>
+          <p>Organic includes one dedicated talent who works exclusively for your brand, without rotation or replacement, plus 1–2 on-location visits per month. Visit dates are scheduled together before production.</p>
         </div>
       </article>
       <article class="clause">
@@ -814,13 +873,31 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
 </footer>
 
 <script>
-const io = new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
-},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.rise').forEach((el,i)=>{
-  el.style.transitionDelay = (i%3)*70 + 'ms';
-  io.observe(el);
-});
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, { threshold: .04 });
+  document.querySelectorAll('.rise').forEach((el, i) => {
+    el.style.setProperty('--rise-delay', (i % 3) * 70 + 'ms');
+    io.observe(el);
+  });
+}
+const reel = document.querySelector('.reel');
+if (reel) {
+  reel.addEventListener('pointermove', event => {
+    if (reducedMotion.matches || event.pointerType === 'touch') return;
+    const rect = reel.getBoundingClientRect();
+    reel.style.setProperty('--tilt-x', ((.5 - (event.clientY - rect.top) / rect.height) * 10) + 'deg');
+    reel.style.setProperty('--tilt-y', (((event.clientX - rect.left) / rect.width - .5) * 14) + 'deg');
+  });
+  reel.addEventListener('pointerleave', () => {
+    reel.style.setProperty('--tilt-x', '0deg');
+    reel.style.setProperty('--tilt-y', '0deg');
+  });
+}
 </script>
 </body>
 </html>
