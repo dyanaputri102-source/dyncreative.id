@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
 <title>DYN Creative, Service Catalog</title>
-<meta name="description" content="Explore DYN Creative Organic, Growth and Premium video packages. Organic starts at IDR 4,500,000/month with 10 reels and a dedicated talent. Portfolio websites and AI automation are available as add-ons.">
+<meta name="description" content="Explore DYN Creative Organic, Growth and Premium video packages. Organic starts at IDR 4,500,000/month with 10 reels. Dedicated talent is included exclusively in Premium. Portfolio websites and AI automation are available as add-ons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -124,7 +124,7 @@ h1 em{font-style:normal;color:var(--flare)}
 }
 
 /* reel of vertical frames */
-.reel{display:flex;gap:14px;justify-content:center}
+.reel{display:flex;width:100%;min-width:0;gap:clamp(8px,2vw,14px);justify-content:center;padding:18px 8px 24px}
 .frame{
   position:relative;
   aspect-ratio:9/16;
@@ -417,7 +417,27 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
   .rise{opacity:1;transform:none}
 }
 /* Add-ons and package refinements */
-.price{font-variant-numeric:tabular-nums}
+.price{font-variant-numeric:tabular-nums;display:grid;grid-template-columns:minmax(0,max-content) max-content;column-gap:8px;row-gap:6px;font-size:clamp(26px,7vw,31px)}
+.price .cur,.price .was{grid-column:1 / -1}
+.price .amt,.price .per{white-space:nowrap}
+.price .per{align-self:end;padding-bottom:3px}
+.hero-grid>*{min-width:0}
+@media(max-width:860px){
+  .reel .frame{will-change:transform;animation-duration:7s}
+  .reel .frame .label{left:5px;bottom:7px;padding:4px 5px;font-size:clamp(7px,1.9vw,9px);letter-spacing:.03em;white-space:nowrap;backdrop-filter:none}
+  .reel .frame .rec{top:8px;right:8px;width:6px;height:6px}
+  .reel .frame::after,.reel .frame .glow{animation:none}
+  .pkg{padding:clamp(20px,5vw,26px)}
+}
+@media(hover:none){.pkg.rise:hover,.slot:hover{transform:none}}
+@media(max-width:420px){
+  .bar-in{gap:10px}
+  .logo{gap:8px}
+  .logo-mark{flex-shrink:0}
+  .logo-name{font-size:17px;white-space:nowrap}
+  .bar-cta{white-space:nowrap}
+}
+.reel.is-idle .frame,.reel.is-idle .frame::after,.reel.is-idle .glow,.reel.is-idle .rec{animation-play-state:paused}
 .talent-detail{display:block;font-size:12px;line-height:1.6;color:var(--ink-soft);margin-top:5px}
 .boost-price .per{color:#BFB6DE}
 .addon-cta{position:relative;z-index:2;display:inline-block;margin-top:24px;background:var(--sun);color:var(--ink);padding:12px 20px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:700}
@@ -663,7 +683,6 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
           <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Caption Writing</li>
           <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>2 Minor Revisions per Video</li>
           <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>HD Video Delivery</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 Dedicated Talent<small class="talent-detail">The same talent works exclusively for your brand, without rotation or replacement.</small></span></li>
           <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#FF5A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–2 On-location Visits per Month</li>
         </ul>
         <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I'm%20interested%20in%20the%20Organic%20package." target="_blank" rel="noopener">Start with Organic on WhatsApp</a>
@@ -711,6 +730,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
           <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Performance Report</li>
           <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly Strategy Consultation</li>
           <li><svg class="tick" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority Support</li>
+                  <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5" stroke="#12BFA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 Dedicated Talent<small class="talent-detail">The same talent works exclusively for your brand, without rotation or replacement.</small></span></li>
         </ul>
         <a class="cta" href="https://wa.me/62881010094857?text=Hi%20DYN%20Creative%2C%20I'm%20interested%20in%20the%20Premium%20package." target="_blank" rel="noopener">Start with Premium on WhatsApp</a>
       </article>
@@ -823,7 +843,7 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
         <div class="cnum">05</div>
         <div>
           <h4>Rescheduling</h4>
-          <p><span class="fill">48 hours</span> notice to move a shoot day. Shoot dates are coordinated with your dedicated talent.</p>
+          <p><span class="fill">48 hours</span> notice to move a shoot day. Shoot dates are coordinated with the production team.</p>
         </div>
       </article>
       <article class="clause">
@@ -843,8 +863,8 @@ a:focus-visible,.slot:focus-visible{outline:3px solid var(--flare);outline-offse
       <article class="clause">
         <div class="cnum">08</div>
         <div>
-          <h4>Organic talent and visits</h4>
-          <p>Organic includes one dedicated talent who works exclusively for your brand, without rotation or replacement, plus 1–2 on-location visits per month. Visit dates are scheduled together before production.</p>
+          <h4>Talent and on-location visits</h4>
+          <p>Only Premium includes one dedicated talent who works exclusively for your brand, without rotation or replacement. Organic includes 1–2 on-location visits per month. Visit dates are scheduled together before production.</p>
         </div>
       </article>
       <article class="clause">
@@ -900,6 +920,7 @@ const heroVideos = document.querySelectorAll('.hero-video');
 let heroInView = true;
 function syncHeroPlayback() {
   const shouldPlay = heroInView && !document.hidden && !reducedMotion.matches;
+  document.querySelector('.reel')?.classList.toggle('is-idle', !shouldPlay);
   heroVideos.forEach(video => {
     if (shouldPlay) { video.play().catch(() => {}); }
     else { video.pause(); }
